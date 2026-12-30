@@ -15,6 +15,7 @@
   --es-line-strong: rgba(43, 38, 32, 0.22);
   --es-seal: #9c3d2e;
   --es-seal-dark: #82321f;
+  --es-chevron: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></svg>');
 
   --ifm-color-primary: #9c3d2e;
   --ifm-color-primary-dark: #8c3729;
@@ -150,10 +151,6 @@ h4 {
   background: var(--es-paper-deep);
 }
 
-.menu__link--active:not(.menu__link--sublist) {
-  background: rgba(156, 61, 46, 0.08);
-}
-
 .blog-list-page article h2 {
   font-size: clamp(1.5rem, 3vw, 1.875rem);
   line-height: 1.4;
@@ -177,9 +174,11 @@ h4 {
 
 /* 外層的 .dropdown 比圖示高（36px 對 20px），圖示預設貼在上緣、比右邊的
    按鈕高 4px；讓外層也用 flex 置中，圖示才會跟下載按鈕、搜尋框對齊。 */
-.navbar__item.dropdown:has(> .navbar__locale) {
-  display: inline-flex;
-  align-items: center;
+@media (min-width: 997px) {
+  .navbar__item.dropdown:has(> .navbar__locale) {
+    display: inline-flex;
+    align-items: center;
+  }
 }
 
 .navbar__link.navbar__locale svg {
@@ -188,4 +187,240 @@ h4 {
 
 .navbar__link.navbar__locale::after {
   font-size: 1rem;
+}
+
+/* ── 主題探索：路線文章 ──
+   只套用在路線文章，不含 /explore 首頁（docs-doc-id-index），
+   首頁的路線卡片需要完整寬度。 */
+html.docs-doc-page:not(.docs-doc-id-index) {
+  /* 內文 17px、欄寬 44rem，中文一行約 41 字 */
+  --es-measure: 44rem;
+}
+
+html.docs-doc-page:not(.docs-doc-id-index)
+  :is(article:has(> .theme-doc-markdown), .pagination-nav) {
+  max-width: var(--es-measure);
+  margin-inline: auto;
+}
+
+html.docs-doc-page:not(.docs-doc-id-index) .theme-doc-markdown {
+  font-size: 1.0625rem;
+  line-height: 1.85;
+
+  h1 {
+    margin-bottom: 1.5rem;
+    font-size: clamp(1.625rem, 3.2vw, 2.125rem);
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+
+  h2 {
+    margin-top: 3.25rem;
+    margin-bottom: 0.875rem;
+    font-size: clamp(1.3125rem, 2.4vw, 1.5rem);
+    line-height: 1.45;
+    text-wrap: balance;
+  }
+
+  > p {
+    margin-bottom: 1.125rem;
+  }
+
+  img {
+    display: block;
+    border-radius: 12px;
+  }
+
+  /* 導言：地區與景點數獨立一行 */
+  blockquote {
+    margin: 1.75rem 0;
+    padding: 1rem 1.25rem;
+    border-left-width: 3px;
+    border-radius: 0 8px 8px 0;
+    line-height: 1.75;
+  }
+
+  blockquote p > strong:first-child {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-size: 0.9375rem;
+    color: var(--es-seal);
+  }
+
+  /* 路線一覽：只留橫線，景點名稱最醒目 */
+  table {
+    margin: 1.25rem 0 1.75rem;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+  }
+
+  table thead {
+    background: none;
+  }
+
+  table thead tr {
+    border-top: 0;
+    border-bottom: 1px solid var(--es-line-strong);
+    background: none;
+  }
+
+  table tbody tr {
+    border-top: 0;
+    border-bottom: 1px solid var(--es-line);
+    background: none;
+  }
+
+  table :is(th, td) {
+    padding: 0.625rem 0.75rem 0.625rem 0;
+    border: 0;
+    text-align: left;
+  }
+
+  table th {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--es-ink-soft);
+  }
+
+  table td {
+    color: var(--es-ink-soft);
+  }
+
+  table td:first-child {
+    font-weight: 600;
+    color: var(--es-ink);
+  }
+
+  :is(ul, ol) {
+    padding-left: 1.5rem;
+  }
+
+  li + li {
+    margin-top: 0.5rem;
+  }
+
+  ol > li::marker {
+    font-weight: 700;
+    color: var(--es-seal);
+  }
+
+  /* 內文連結加底線，不只靠顏色分辨 */
+  :is(p, li) > a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  /* 文末的封面照片出處 */
+  > p:last-child > em:only-child {
+    font-size: 0.875rem;
+    font-style: normal;
+    color: var(--es-ink-soft);
+  }
+}
+
+/* 中文標題只在標點處換行，不拆開「花見小路」這類詞；
+   單段太長、放不下時才允許從中間斷。 */
+html[lang^="zh"] .theme-doc-markdown :is(h1, h2) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* 麵包屑：一般文字，不用色塊 */
+.theme-doc-breadcrumbs {
+  --ifm-breadcrumb-padding-horizontal: 0.25rem;
+  --ifm-breadcrumb-item-background-active: transparent;
+  margin-bottom: 1.25rem;
+}
+
+.theme-doc-breadcrumbs .breadcrumbs__item--active .breadcrumbs__link {
+  color: var(--es-ink-soft);
+}
+
+/* 上一篇／下一篇 */
+.pagination-nav__link {
+  border-color: var(--es-line-strong);
+  border-radius: 12px;
+}
+
+.pagination-nav__label {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+/* ── 側邊欄：國家 > 城市 > 路線，三層各有不同的字重與大小 ── */
+.theme-doc-sidebar-menu {
+  --ifm-menu-color: var(--es-ink-soft);
+  --ifm-menu-color-background-active: transparent;
+  --ifm-menu-color-background-hover: rgba(43, 38, 32, 0.05);
+  --ifm-menu-link-padding-horizontal: 0.625rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+/* 國家 */
+.theme-doc-sidebar-item-category-level-1 > .menu__list-item-collapsible > .menu__link,
+.theme-doc-sidebar-item-link-level-1 > .menu__link {
+  font-weight: 700;
+  color: var(--es-ink);
+}
+
+.theme-doc-sidebar-menu > li + li {
+  margin-top: 0.5rem;
+}
+
+/* 城市 */
+.theme-doc-sidebar-item-category-level-2 > .menu__list-item-collapsible > .menu__link {
+  font-weight: 500;
+}
+
+/* 路線：左側細線把同一城市的路線串在一起 */
+.theme-doc-sidebar-menu .menu__list .menu__list,
+.theme-doc-sidebar-item-category-level-1 > .menu__list:has(> .theme-doc-sidebar-item-link) {
+  margin: 0.125rem 0 0.5rem 0.625rem;
+  padding-left: 0;
+  border-left: 1px solid var(--es-line-strong);
+}
+
+.theme-doc-sidebar-item-link:not(.theme-doc-sidebar-item-link-level-1) > .menu__link {
+  padding-left: 0.875rem;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+/* 目前所在的國家與城市只改顏色，色塊與粗線留給目前這一篇 */
+.theme-doc-sidebar-menu .menu__link--sublist.menu__link--active {
+  color: var(--es-seal);
+}
+
+.theme-doc-sidebar-menu .menu__link--active:not(.menu__link--sublist) {
+  background: rgba(156, 61, 46, 0.08);
+  color: var(--es-seal);
+  font-weight: 600;
+}
+
+.theme-doc-sidebar-item-link:not(.theme-doc-sidebar-item-link-level-1)
+  > .menu__link--active {
+  box-shadow: -2px 0 0 var(--es-seal);
+}
+
+/* 展開箭頭縮小、顏色放淡，不搶文字 */
+.theme-doc-sidebar-menu .menu__link--sublist-caret::after {
+  min-width: 1rem;
+  width: 1rem;
+  height: 1rem;
+  background: var(--es-ink-muted);
+  mask: var(--es-chevron) center / 1rem 1rem no-repeat;
+}
+
+/* 右側目錄 */
+.table-of-contents {
+  --ifm-toc-link-color: var(--es-ink-soft);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.table-of-contents__link--active {
+  font-weight: 600;
 }

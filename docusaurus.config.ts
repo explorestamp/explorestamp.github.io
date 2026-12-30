@@ -158,6 +158,12 @@ const config: Config = {
       disableSwitch: true,
       respectPrefersColorScheme: false,
     },
+    docs: {
+      sidebar: {
+        // 路線會超過一百條，一次只展開一個國家或城市，側邊欄才不會太長。
+        autoCollapseCategories: true,
+      },
+    },
     navbar: {
       title: "ExploreStamp",
       logo: {
