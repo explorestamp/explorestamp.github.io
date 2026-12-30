@@ -2,5 +2,69 @@
   "version.label": {
     "message": "Next",
     "description": "The label for version current"
+  },
+  "sidebar.resourceSidebar.category.taiwan": {
+    "message": "Taiwan",
+    "description": "The label for category 臺灣 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-islandwide": {
+    "message": "Islandwide",
+    "description": "The label for category 全臺 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-taipei": {
+    "message": "Taipei & New Taipei",
+    "description": "The label for category 臺北・新北 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-taichung": {
+    "message": "Taichung",
+    "description": "The label for category 臺中 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-yunlin": {
+    "message": "Yunlin",
+    "description": "The label for category 雲林 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-tainan": {
+    "message": "Tainan",
+    "description": "The label for category 臺南 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-kaohsiung": {
+    "message": "Kaohsiung",
+    "description": "The label for category 高雄 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-yilan": {
+    "message": "Yilan",
+    "description": "The label for category 宜蘭 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-hualien": {
+    "message": "Hualien",
+    "description": "The label for category 花蓮 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan": {
+    "message": "Japan",
+    "description": "The label for category 日本 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-kyoto": {
+    "message": "Kyoto",
+    "description": "The label for category 京都 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-osaka": {
+    "message": "Osaka",
+    "description": "The label for category 大阪 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-okinawa": {
+    "message": "Okinawa",
+    "description": "The label for category 沖繩 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.korea": {
+    "message": "South Korea",
+    "description": "The label for category 韓國 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.uk": {
+    "message": "United Kingdom",
+    "description": "The label for category 英國 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.usa": {
+    "message": "United States",
+    "description": "The label for category 美國 in sidebar resourceSidebar"
   }
 }

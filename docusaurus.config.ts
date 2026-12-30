@@ -19,6 +19,24 @@ const SITE_META: Record<string, { title: string; tagline: string }> = {
 const currentLocale = process.env.DOCUSAURUS_CURRENT_LOCALE ?? "zh-TW";
 const siteMeta = SITE_META[currentLocale] ?? SITE_META["zh-TW"];
 
+// 路線文章原本在部落格，搬到主題探索後，舊網址轉到新網址。每個語系都會產生。
+const MOVED_ROUTES: Record<string, string> = {
+  "/blog/tainan-walk-route": "/explore/tw-tainan-walk",
+  "/blog/yilan-jiaoxi-route": "/explore/tw-ila-yilan-jiaoxi",
+  "/blog/taiwan-sugar-mills-route": "/explore/tw-sugar-mills",
+  "/blog/huwei-beigang-route": "/explore/tw-yun-huwei-beigang",
+  "/blog/xiluo-douliu-route": "/explore/tw-yun-xiluo-douliu",
+  "/blog/ai-foodie-map-route": "/explore/tw-tpe-ai-foodie-map",
+  "/blog/taichung-old-town-route": "/explore/tw-tcg-old-town",
+  "/blog/taichung-park-old-houses-route": "/explore/tw-tcg-park-and-old-houses",
+  "/blog/taichung-calligraphy-greenway-route": "/explore/tw-tcg-calligraphy-greenway",
+  "/blog/taichung-new-landmarks-route": "/explore/tw-tcg-new-city",
+  "/blog/nantun-wufeng-route": "/explore/tw-tcg-nantun-wufeng",
+  "/blog/tunghai-gaomei-route": "/explore/tw-tcg-tunghai-coast",
+  "/blog/fengyuan-houli-route": "/explore/tw-tcg-fengyuan-houli",
+  "/blog/okinawa-island-loop-route": "/explore/jp-okinawa-island-loop",
+};
+
 const config: Config = {
   title: siteMeta.title,
   tagline: siteMeta.tagline,
@@ -98,6 +116,15 @@ const config: Config = {
     ],
   ],
   plugins: [
+    [
+      "@docusaurus/plugin-client-redirects",
+      {
+        redirects: Object.entries(MOVED_ROUTES).map(([from, to]) => ({
+          from,
+          to,
+        })),
+      },
+    ],
     [
       "@easyops-cn/docusaurus-search-local",
       {

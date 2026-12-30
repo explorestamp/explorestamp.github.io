@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import { translate } from "@docusaurus/Translate";
+import { useDocsData } from "@docusaurus/plugin-content-docs/client";
 import collections from "@site/src/data/collections.json";
 import styles from "./styles.module.css";
 
@@ -16,24 +17,6 @@ type Collection = {
   coverImageUrl: string;
 };
 
-// 有對應文章的路線，卡片連到文章。
-const ARTICLES: Record<string, string> = {
-  "tw-tainan-walk": "/blog/tainan-walk-route",
-  "tw-ila-yilan-jiaoxi": "/blog/yilan-jiaoxi-route",
-  "tw-sugar-mills": "/blog/taiwan-sugar-mills-route",
-  "tw-yun-huwei-beigang": "/blog/huwei-beigang-route",
-  "tw-yun-xiluo-douliu": "/blog/xiluo-douliu-route",
-  "tw-tpe-ai-foodie-map": "/blog/ai-foodie-map-route",
-  "tw-tcg-old-town": "/blog/taichung-old-town-route",
-  "tw-tcg-park-and-old-houses": "/blog/taichung-park-old-houses-route",
-  "tw-tcg-calligraphy-greenway": "/blog/taichung-calligraphy-greenway-route",
-  "tw-tcg-new-city": "/blog/taichung-new-landmarks-route",
-  "tw-tcg-nantun-wufeng": "/blog/nantun-wufeng-route",
-  "tw-tcg-tunghai-coast": "/blog/tunghai-gaomei-route",
-  "tw-tcg-fengyuan-houli": "/blog/fengyuan-houli-route",
-  "jp-okinawa-island-loop": "/blog/okinawa-island-loop-route",
-};
-
 /** 主題探索頁的路線卡片：封面照片、名稱、地區、景點數與簡介。 */
 export default function RouteCards({
   country,
@@ -42,13 +25,20 @@ export default function RouteCards({
 }): ReactNode {
   const { i18n } = useDocusaurusContext();
   const lang = i18n.currentLocale === "en" ? "en" : "zh";
+  // 文章放在 docs/<國家>/<城市>/<路線 id>.md，檔名等於路線 id，卡片就會自動連過去。
+  const articles = new Map(
+    useDocsData(undefined).versions[0].docs.map((doc) => [
+      doc.id.split("/").pop(),
+      doc.path,
+    ]),
+  );
   const items = (collections as Collection[]).filter(
     (c) => c.country === country,
   );
   return (
     <div className={styles.grid}>
       {items.map((c) => {
-        const article = ARTICLES[c.id];
+        const article = articles.get(c.id);
         const body = (
           <>
             <img
