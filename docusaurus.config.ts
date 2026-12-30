@@ -162,6 +162,8 @@ const config: Config = {
       sidebar: {
         // 路線會超過一百條，一次只展開一個國家或城市，側邊欄才不會太長。
         autoCollapseCategories: true,
+        // 桌機版側邊欄底部顯示收合按鈕，可以把整條側邊欄收起來。
+        hideable: true,
       },
     },
     navbar: {
