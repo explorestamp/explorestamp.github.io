@@ -12,8 +12,8 @@
     "description": "The label for category 全臺 in sidebar resourceSidebar"
   },
   "sidebar.resourceSidebar.category.taiwan-taipei": {
-    "message": "Taipei & New Taipei",
-    "description": "The label for category 臺北・新北 in sidebar resourceSidebar"
+    "message": "Taipei",
+    "description": "The label for category 臺北 in sidebar resourceSidebar"
   },
   "sidebar.resourceSidebar.category.taiwan-taichung": {
     "message": "Taichung",
@@ -66,5 +66,105 @@
   "sidebar.resourceSidebar.category.usa": {
     "message": "United States",
     "description": "The label for category 美國 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-new-taipei": {
+    "message": "New Taipei",
+    "description": "The label for category 新北 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-keelung": {
+    "message": "Keelung",
+    "description": "The label for category 基隆 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-taoyuan": {
+    "message": "Taoyuan",
+    "description": "The label for category 桃園 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-hsinchu": {
+    "message": "Hsinchu",
+    "description": "The label for category 新竹 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-chiayi": {
+    "message": "Chiayi",
+    "description": "The label for category 嘉義 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-nationwide": {
+    "message": "Nationwide",
+    "description": "The label for category 全日本 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-tokyo": {
+    "message": "Tokyo",
+    "description": "The label for category 東京 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-nara": {
+    "message": "Nara",
+    "description": "The label for category 奈良 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-kobe": {
+    "message": "Kobe & Himeji",
+    "description": "The label for category 神戶・姬路 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-nagoya": {
+    "message": "Nagoya",
+    "description": "The label for category 名古屋 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-kanazawa": {
+    "message": "Kanazawa",
+    "description": "The label for category 金澤 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-hiroshima": {
+    "message": "Hiroshima",
+    "description": "The label for category 廣島 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-fukuoka": {
+    "message": "Fukuoka",
+    "description": "The label for category 福岡 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.japan-hokkaido": {
+    "message": "Hokkaido",
+    "description": "The label for category 北海道 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.hong-kong": {
+    "message": "Hong Kong",
+    "description": "The label for category 香港 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.macau": {
+    "message": "Macau",
+    "description": "The label for category 澳門 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.australia": {
+    "message": "Australia",
+    "description": "The label for category 澳洲 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.new-zealand": {
+    "message": "New Zealand",
+    "description": "The label for category 紐西蘭 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.poland": {
+    "message": "Poland",
+    "description": "The label for category 波蘭 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.norway": {
+    "message": "Norway",
+    "description": "The label for category 挪威 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.sweden": {
+    "message": "Sweden",
+    "description": "The label for category 瑞典 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.finland": {
+    "message": "Finland",
+    "description": "The label for category 芬蘭 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.canada": {
+    "message": "Canada",
+    "description": "The label for category 加拿大 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.egypt": {
+    "message": "Egypt",
+    "description": "The label for category 埃及 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.cross-country": {
+    "message": "Across countries",
+    "description": "The label for category 跨國 in sidebar resourceSidebar"
   }
 }
