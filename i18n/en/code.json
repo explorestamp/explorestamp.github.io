@@ -878,5 +878,11 @@
   },
   "footer.localeDropdown.ariaLabel": {
     "message": "Choose language"
+  },
+  "spotVideo.label": {
+    "message": "Watch: the story behind this place"
+  },
+  "spotVideo.hint": {
+    "message": "About a minute, in Mandarin. Tap to play (from YouTube)."
   }
 }

@@ -62,6 +62,8 @@ Most old mills have retired, but Huwei still makes sugar. Visit during the winte
 
 The ice shop is open every day, so you won't be disappointed whatever the season.
 
+<SpotVideo spot="tw-yun-factory-huweisugar" />
+
 ### Suantou Sugar Factory: a century-old molasses tank
 
 The Suantou mill in Liujiao, Chiayi, keeps its century-old molasses tank and a whole cluster of Japanese-era dormitories. The cane train ticket office is right next to the ice shop: ice pop in one hand, ticket in the other is the standard kit here.

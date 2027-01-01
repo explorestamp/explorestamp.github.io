@@ -50,6 +50,8 @@ Old and new timber were combined in the rebuilding, after long public debate abo
 
 **Before you stamp:** Look up and count the round holes in the dormer. There were three in 1916 and a fourth came with the 1937 extension, so the station calls it "three plus one."
 
+<SpotVideo spot="tw-tpe-heritage-xinbeitoustation" />
+
 ## Beitou Park: the statue vanished, the bridge stayed
 
 The park and its public bathhouse opened on the same day, 17 June 1913. Taipei's prefect, Imura Daikichi, had pushed the project, and in 1934 the locals put up a bronze bust of him. Soon afterwards it vanished, leaving only the base. For the park's centenary in 2013 the city gave him a new memorial, and his descendants came from Japan to see it.

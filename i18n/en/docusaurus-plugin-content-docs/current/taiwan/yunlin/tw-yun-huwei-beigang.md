@@ -40,6 +40,8 @@ Most of Taiwan's old sugar mills have closed and become parks and museums. Huwei
 
 Come in winter and, with luck, you'll see a narrow-gauge cane train hauling carriages full of sugarcane into the mill, with a faint smell of sugar in the air. Any other time of year, the ice shop is open every day. An ice pop in front of the old mill buildings is the classic way to start in Huwei.
 
+<SpotVideo spot="tw-yun-factory-huweisugar" />
+
 ## Yunlin Hand Puppet Museum: puppets in an old government hall
 
 Yunlin is the home of Taiwanese glove puppetry, and many people in Taiwan grew up watching its puppet heroes on TV.

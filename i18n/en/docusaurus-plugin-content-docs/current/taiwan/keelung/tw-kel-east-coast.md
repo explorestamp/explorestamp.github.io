@@ -66,6 +66,8 @@ Leave time for the regional gallery, which recreates a night in the old fishing 
 
 **Before you stamp:** Look up in the main building and find a steel beam far too thick for a museum.
 
+<SpotVideo spot="tw-kel-museum-nmmst" />
+
 ## Chaojing Smart Ocean Hall: jellyfish first, then the lawn
 "Chaojing" means the zone where warm and cold currents meet. The aquarium has live tropical fish and jellyfish, along with projections and motion games. Children tend to move slowly here because they want to play at every stop.
 

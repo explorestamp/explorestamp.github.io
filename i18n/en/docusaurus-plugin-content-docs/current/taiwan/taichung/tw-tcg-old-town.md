@@ -56,6 +56,8 @@ Miyahara was an eye clinic in the Japanese era. Today it sells ice cream and pas
 
 There's often a queue at the door. When it's your turn, pick a scoop and a few toppings.
 
+<SpotVideo spot="tw-tcg-food-miyahara" />
+
 ## Fourth Credit Cooperative: ice cream in an old bank
 
 A few steps further on is the Fourth Credit Cooperative of 1966, also turned into an ice cream shop. The old counters and vault are still there, and once you've picked a flavor you eat it among them.

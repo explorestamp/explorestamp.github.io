@@ -159,3 +159,15 @@ These cover photos come from [Wikimedia Commons](https://commons.wikimedia.org/)
 - Changhua: Locomotive Hotel, Great Buddha and Ba-wan — [photo](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png) by [RwysTC](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 
 Chihkan Tower photo on the homepage postcard example and the "Meet ExploreStamp" and "A Walk Through Tainan" post covers — [photo](https://unsplash.com/photos/UGxHQLfU4Aw) by [Ricky LK](https://unsplash.com/@rickyrynselo)
+
+## Video covers
+
+Video covers in the articles are adapted from these photos: darkened, cropped and overlaid with text. Each adapted cover keeps the license of its original photo. The Ishigaki Limestone Cave cover is our own photo.
+
+- Huwei Sugar Factory — 夢夢狐 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sugar_cane_train_passes_through_shepherd%27s_needle_flowers_fields_in_Huwei.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- Miyahara — Tze Chiang Hao / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_2023_entrance_of_Miyahara_Ice_Cream_at_Miyahara_Eye_Hospital.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Xinbeitou Historic Station — Mkoo2010 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xinbeitou_Historic_Station,_Taipei_City_(Taiwan).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- National Museum of Marine Science and Technology — SSR2000 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:National_Museum_of_Marine_Science_and_Technology_theme_pavilion_20140111.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- Luodong Forestry Culture Park — Peter in s / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Luodong_Forestry_Culture_Park_7.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- Shengxing Station — 丘崈 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%8B%9D%E8%88%88%E8%BB%8A%E7%AB%99%E6%9C%88%E5%8F%B0.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Daxi Old Street — 氏子 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%B5%99%E5%B4%81%E4%B8%8B%E8%A1%97%E6%96%87%E8%8F%AF%E5%A0%82%E3%80%81%E5%8D%94%E5%92%8C%E3%80%81%E9%8A%98%E8%88%88.jpg), [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)

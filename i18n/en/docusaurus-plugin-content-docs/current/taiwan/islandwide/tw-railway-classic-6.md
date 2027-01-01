@@ -57,6 +57,8 @@ Its old name was Shiliufen, which a teahouse on the old street still uses. At ab
 
 **Before you stamp:** Find the tiger teeth, then the stone marker by the tracks declaring this the railway's highest point.
 
+<SpotVideo spot="tw-mia-railway-shengxing" />
+
 ## Jiji Station: they left the joins showing
 Back to the building that nearly went. Once demolition was called off, volunteers took down the roof tiles and saved them, propped up the leaning frame and covered it with sheet metal. Then the money ran out for seven months, until a construction company offered to rebuild the whole thing and donate it.
 

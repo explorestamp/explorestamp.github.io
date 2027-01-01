@@ -159,3 +159,15 @@ App 裡任務集的封面照片來自 [Unsplash](https://unsplash.com/)，依 [U
 - 彰化：火車頭旅館、大佛與肉圓 — [RwysTC](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 
 首頁明信片範例、「認識 ExploreStamp 探索印記」與「府城散策」文章封面的赤崁樓照片 — [Ricky LK](https://unsplash.com/@rickyrynselo) 拍攝的[照片](https://unsplash.com/photos/UGxHQLfU4Aw)
+
+## 影片封面
+
+文章裡的影片封面改作自下列照片：調暗、裁切並加上文字。改作後的封面採用與原照片相同的授權。石垣島鐘乳洞的封面是探索印記實地拍攝。
+
+- 虎尾糖廠 — 夢夢狐 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sugar_cane_train_passes_through_shepherd%27s_needle_flowers_fields_in_Huwei.jpg)，[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- 宮原眼科 — Tze Chiang Hao / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:June_2023_entrance_of_Miyahara_Ice_Cream_at_Miyahara_Eye_Hospital.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- 新北投車站 — Mkoo2010 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Xinbeitou_Historic_Station,_Taipei_City_(Taiwan).jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- 國立海洋科技博物館 — SSR2000 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:National_Museum_of_Marine_Science_and_Technology_theme_pavilion_20140111.jpg)，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0)
+- 羅東林業文化園區 — Peter in s / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Luodong_Forestry_Culture_Park_7.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- 勝興車站 — 丘崈 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%8B%9D%E8%88%88%E8%BB%8A%E7%AB%99%E6%9C%88%E5%8F%B0.jpg)，[CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- 大溪老街 — 氏子 / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%B5%99%E5%B4%81%E4%B8%8B%E8%A1%97%E6%96%87%E8%8F%AF%E5%A0%82%E3%80%81%E5%8D%94%E5%92%8C%E3%80%81%E9%8A%98%E8%88%88.jpg)，[CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)

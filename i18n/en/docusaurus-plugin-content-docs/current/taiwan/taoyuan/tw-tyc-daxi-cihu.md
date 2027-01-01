@@ -37,6 +37,8 @@ Around 1919 the Japanese colonial government widened the streets, and buildings 
 
 **Before you stamp:** Look up for one of these names, 建成商行, 金興 or 蘭室, and decide whether its neighbour won or lost.
 
+<SpotVideo spot="tw-tyc-heritage-daxi" />
+
 ## Daxi Wood Art Ecomuseum: the town is the gallery
 In 1843 the wealthy Lin family settled in Daxi and brought carpenters from China to build an enormous house. Before going home, the craftsmen trained local apprentices. The mansion has vanished; its land is now a school and a sports park. The skills stayed.
 

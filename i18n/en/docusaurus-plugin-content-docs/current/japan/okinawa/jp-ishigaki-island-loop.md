@@ -40,6 +40,8 @@ There's also a rock shaped like Totoro and a chamber where falling drops ring li
 
 **Before you stamp:** Find a fossil shell and hold your hand near it, without touching. Which is bigger?
 
+<SpotVideo spot="jp-isg-nature-limestonecave" />
+
 ## Ishigaki Island Astronomical Observatory: named after a cluster of stars
 The big telescope is called Murikabushi, the local word for the Pleiades, that small huddle of stars in the winter sky. Its mirror is 105 centimetres across, and an asteroid has been named after it.
 

@@ -41,6 +41,8 @@ Logging stopped in 1982. The engines retired and birds took over the pond.
 
 **Before you stamp:** Start at the edge of the log pond, then walk to the railway tracks in the park. You've just followed the timber's switch from water to land.
 
+<SpotVideo spot="tw-ila-heritage-luodongforestry" />
+
 ## Dongshan River Water Park: first stop the floods, then get in
 This river used to burst its banks, so people nearby had little love for it. Once the channel was straightened and the water behaved, Yilan asked a braver question: could a river everyone feared become somewhere they wanted to be?
 
