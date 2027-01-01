@@ -9,7 +9,7 @@ description: "Two days of mountains and sea in Hualien: a beach named after a bu
 ![Qixingtan, Taroko and Liyu Lake cover photo](https://api.explorestamp.com/covers/tw-hua-mountains-sea.jpg)
 
 > **Hualien · 6 places**
-> Listen to the pebble beach at Qixingtan, see Taroko's gorge, paddle on Liyu Lake and visit the ocean park.
+> Listen to the pebble beach at Qixingtan, start at the mouth of Taroko's gorge, paddle on Liyu Lake and visit the ocean park.
 
 At Qixingtan, start by closing your eyes.
 

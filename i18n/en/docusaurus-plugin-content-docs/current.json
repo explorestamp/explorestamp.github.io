@@ -166,5 +166,21 @@
   "sidebar.resourceSidebar.category.cross-country": {
     "message": "Across countries",
     "description": "The label for category 跨國 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-changhua": {
+    "message": "Changhua",
+    "description": "The label for category 彰化 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-nantou": {
+    "message": "Nantou",
+    "description": "The label for category 南投 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-pingtung": {
+    "message": "Pingtung",
+    "description": "The label for category 屏東 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-taitung": {
+    "message": "Taitung",
+    "description": "The label for category 臺東 in sidebar resourceSidebar"
   }
 }

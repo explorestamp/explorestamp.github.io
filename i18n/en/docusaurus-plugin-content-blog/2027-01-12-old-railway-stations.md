@@ -63,7 +63,7 @@ For traces of the past, visit the Hualien Railway Cultural Park near the old sta
 
 ## Collect them with ExploreStamp
 
-All six stations are on ExploreStamp's "Old Stations with Wooden Platforms" route. Tap "Check in" when you arrive, and a ticket-shaped stamp goes into your stamp book.
+All six stations are on ExploreStamp's "Old Stations, Old Platforms" route. Tap "Check in" when you arrive, and a ticket-shaped stamp goes into your stamp book.
 
 See the routes under [Explore](/explore).
 

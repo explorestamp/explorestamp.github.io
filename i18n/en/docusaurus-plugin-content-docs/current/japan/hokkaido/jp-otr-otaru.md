@@ -9,7 +9,7 @@ description: "Half a day to a day in Otaru: ring the old station bell, find a 19
 ![Otaru: Canal, Glass and Music Boxes cover photo](https://api.explorestamp.com/covers/jp-otr-otaru.jpg)
 
 > **Hokkaido · 5 places**
-> From Otaru's old station along the canal's stone warehouses to Sakaimachi's glass and music boxes, where the steam clock sings on the hour.
+> From Otaru's old station along the canal's stone warehouses to Sakaimachi's glass and music boxes, where the steam clock whistles every 15 minutes.
 
 Put the postcard away and picture a different Otaru Canal. The water doesn't move. Wrecked barges lie in it, household drains run into it, and gas bubbles up from the sludge. You'd hold your nose.
 

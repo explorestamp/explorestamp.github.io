@@ -3,16 +3,16 @@
     "id": "tw-railway-classic-6",
     "country": "TW",
     "name": {
-      "zh": "老車站：木造月台的時光",
-      "en": "Old Stations with Wooden Platforms"
+      "zh": "老車站：月台上的舊時光",
+      "en": "Old Stations, Old Platforms"
     },
     "regionLabel": {
       "zh": "全臺",
       "en": "Taiwan"
     },
     "description": {
-      "zh": "從山城內灣到平溪菁桐，一座座老車站還留著木造站房和手寫時刻表的味道，一站蓋一枚。",
-      "en": "From hillside Neiwan to Jingtong on the Pingxi line, old stations that still keep their wooden halls and old-railway feel."
+      "zh": "從山城內灣到平溪菁桐，看木造站房、老月台和拱窗大廳，一座老車站蓋一枚。",
+      "en": "From hillside Neiwan to Jingtong on the Pingxi line: wooden halls, old platforms and arched windows, one stamp per station."
     },
     "spotCount": 6,
     "coverImageUrl": "https://api.explorestamp.com/covers/tw-railway-classic-6.jpg"
@@ -65,8 +65,8 @@
       "en": "Taiwan"
     },
     "description": {
-      "zh": "從故宮的翠玉白菜到科博館的恐龍，北中南的博物館，一趟看遍藝術、自然與海港。",
-      "en": "From jade cabbage at the Palace Museum to dinosaurs in Taichung, museums from north to south."
+      "zh": "從故宮的文物到科博館的恐龍，北中南的博物館，一趟看遍藝術、自然與海港。",
+      "en": "From the treasures of the Palace Museum to dinosaurs in Taichung, museums from north to south."
     },
     "spotCount": 6,
     "coverImageUrl": "https://api.explorestamp.com/covers/tw-museum-grand-tour.jpg"
@@ -173,7 +173,7 @@
       "en": "Kyoto"
     },
     "description": {
-      "zh": "穿過千本鳥居、走進嵐山竹林、在錦市場邊走邊吃，京都要用腳慢慢認識。",
+      "zh": "穿過千本鳥居、走進嵐山竹林、到錦市場嚐玉子燒，京都要用腳慢慢認識。",
       "en": "Walk through a thousand torii, into the Arashiyama bamboo and down Nishiki Market: Kyoto is best taken slowly, on foot."
     },
     "spotCount": 6,
@@ -237,16 +237,16 @@
     "id": "jp-market-food-walk",
     "country": "JP",
     "name": {
-      "zh": "日本市場：邊走邊吃",
-      "en": "Japanese Markets to Snack Through"
+      "zh": "日本市場：空著肚子去",
+      "en": "Japanese Markets: Come Hungry"
     },
     "regionLabel": {
       "zh": "日本",
       "en": "Japan"
     },
     "description": {
-      "zh": "從東京一路到那霸的市場，空著肚子去，邊走邊吃，一座市場蓋一枚章。",
-      "en": "Markets from Tokyo all the way to Naha: come hungry and eat your way to a stamp at each."
+      "zh": "從東京一路到那霸的市場，空著肚子去，在店門口吃完再往前走，一座市場蓋一枚章。",
+      "en": "Markets from Tokyo to Naha: come hungry, eat at each shop front, and collect a stamp at every one."
     },
     "spotCount": 4,
     "coverImageUrl": "https://api.explorestamp.com/covers/jp-market-food-walk.jpg"
@@ -417,7 +417,7 @@
     "id": "au-queensland-brisbane-cairns",
     "country": "AU",
     "name": {
-      "zh": "昆士蘭：抱無尾熊、搭火車上山",
+      "zh": "昆士蘭：看無尾熊、搭火車上山",
       "en": "Queensland: Koalas and a Train to Kuranda"
     },
     "regionLabel": {
@@ -425,7 +425,7 @@
       "en": "Queensland"
     },
     "description": {
-      "zh": "在布里斯本抱無尾熊、喝 XXXX 啤酒，再到凱恩斯搭百年觀光火車上庫蘭達。",
+      "zh": "在布里斯本看無尾熊、喝 XXXX 啤酒，再到凱恩斯搭百年觀光火車上庫蘭達。",
       "en": "Meet koalas and taste XXXX in Brisbane, then ride the century-old railway up to Kuranda from Cairns."
     },
     "spotCount": 7,
@@ -1721,8 +1721,8 @@
       "en": "Hualien"
     },
     "description": {
-      "zh": "七星潭的礫石海灘聽浪、太魯閣的峽谷，再到鯉魚潭划船，海洋公園也在路線上。",
-      "en": "Listen to the pebble beach at Qixingtan, see Taroko's gorge, paddle on Liyu Lake and visit the ocean park."
+      "zh": "七星潭的礫石海灘聽浪、太魯閣的峽谷入口，再到鯉魚潭划船，海洋公園也在路線上。",
+      "en": "Listen to the pebble beach at Qixingtan, start at the mouth of Taroko's gorge, paddle on Liyu Lake and visit the ocean park."
     },
     "spotCount": 6,
     "coverImageUrl": "https://api.explorestamp.com/covers/tw-hua-mountains-sea.jpg"
@@ -2333,7 +2333,7 @@
       "en": "Okinawa"
     },
     "description": {
-      "zh": "美國村的摩天輪、真榮田岬的藍洞、萬座毛的象鼻岩，開過古宇利大橋，最後到美麗海水族館。",
+      "zh": "美國村的海邊街道、真榮田岬的藍洞、萬座毛的象鼻岩，開過古宇利大橋，最後到美麗海水族館。",
       "en": "American Village, the blue waters of Cape Maeda, Manzamo's elephant rock, the drive over Kōri Bridge and Churaumi."
     },
     "spotCount": 8,
@@ -2405,8 +2405,8 @@
       "en": "Hokkaido"
     },
     "description": {
-      "zh": "從小樽老車站出發，沿運河看石造倉庫，在堺町通看玻璃和音樂盒，蒸汽鐘整點會響。",
-      "en": "From Otaru's old station along the canal's stone warehouses to Sakaimachi's glass and music boxes, where the steam clock sings on the hour."
+      "zh": "從小樽老車站出發，沿運河看石造倉庫，在堺町通看玻璃和音樂盒，蒸汽鐘每15分鐘響一次。",
+      "en": "From Otaru's old station along the canal's stone warehouses to Sakaimachi's glass and music boxes, where the steam clock whistles every 15 minutes."
     },
     "spotCount": 5,
     "coverImageUrl": "https://api.explorestamp.com/covers/jp-otr-otaru.jpg"
@@ -2482,5 +2482,252 @@
     },
     "spotCount": 6,
     "coverImageUrl": "https://api.explorestamp.com/covers/jp-htk-miyajima.jpg"
+  },
+  {
+    "id": "tw-kel-harbor",
+    "country": "TW",
+    "name": {
+      "zh": "基隆港邊：車站、廟口到砲台",
+      "en": "Keelung Harbor: Station, Night Market and Fort"
+    },
+    "regionLabel": {
+      "zh": "基隆",
+      "en": "Keelung"
+    },
+    "description": {
+      "zh": "下了火車就是港口，沿著港邊走到廟口吃一輪，搭電梯上基隆塔看港，最後爬上清朝的砲台。",
+      "en": "Step off the train onto the harbor, eat your way through Miaokou, ride up Keelung Tower for the view, and end at a Qing-era fort."
+    },
+    "spotCount": 11
+  },
+  {
+    "id": "tw-kel-east-coast",
+    "country": "TW",
+    "name": {
+      "zh": "正濱彩色屋到八斗子海岸",
+      "en": "Zhengbin's Painted Houses to the Badouzi Coast"
+    },
+    "regionLabel": {
+      "zh": "基隆",
+      "en": "Keelung"
+    },
+    "description": {
+      "zh": "正濱漁港的彩色屋、和平島的奇岩，再往東到八斗子，看海科館、走望幽谷、在最靠海的車站蓋一枚。",
+      "en": "Zhengbin's painted houses, Heping Island's rocks, then east to Badouzi for the marine museum, a headland walk and a seaside station."
+    },
+    "spotCount": 7
+  },
+  {
+    "id": "tw-kel-west-forts",
+    "country": "TW",
+    "name": {
+      "zh": "基隆西岸：海蝕洞、砲台與情人湖",
+      "en": "Keelung's West Side: Sea Cave, Forts and Lovers Lake"
+    },
+    "regionLabel": {
+      "zh": "基隆",
+      "en": "Keelung"
+    },
+    "description": {
+      "zh": "鑽進海蝕洞裡的仙洞巖，爬上白米甕和大武崙兩座砲台看港口，最後到山上的情人湖散步。",
+      "en": "Squeeze through the sea-cave temple at Xiandong, climb two old forts above the harbor, and finish with a walk around Lovers Lake."
+    },
+    "spotCount": 4
+  },
+  {
+    "id": "jp-ishigaki-island-loop",
+    "country": "JP",
+    "name": {
+      "zh": "石垣島環島兜風",
+      "en": "Ishigaki Island Loop Drive"
+    },
+    "regionLabel": {
+      "zh": "石垣島",
+      "en": "Ishigaki"
+    },
+    "description": {
+      "zh": "從鐘乳洞、天文台和唐人墓出發，繞到御神崎和川平灣看海，一路北上平久保崎燈塔，最後在機場蓋一枚。",
+      "en": "From the limestone cave, the observatory and the Chinese tomb, round the west coast to Ugansaki and Kabira Bay, head north to the Hirakubozaki lighthouse and finish at the airport."
+    },
+    "spotCount": 10
+  },
+  {
+    "id": "jp-ishigaki-town",
+    "country": "JP",
+    "name": {
+      "zh": "石垣市區散步",
+      "en": "A Walk Around Ishigaki Town"
+    },
+    "regionLabel": {
+      "zh": "石垣島",
+      "en": "Ishigaki"
+    },
+    "description": {
+      "zh": "從離島碼頭出發，經過730紀念碑與八重山博物館，逛完公設市場，再走到宮良殿內和桃林寺。",
+      "en": "Start at the ferry terminal, pass the 730 Monument and the Yaeyama Museum, browse the public market, then walk on to Miyara Donchi and Torinji Temple."
+    },
+    "spotCount": 6
+  },
+  {
+    "id": "tw-pif-kenting",
+    "country": "TW",
+    "name": {
+      "zh": "墾丁：古城門走到臺灣本島最南的燈塔",
+      "en": "Kenting: Old City Gate to the Main Island's Southernmost Lighthouse"
+    },
+    "regionLabel": {
+      "zh": "屏東",
+      "en": "Pingtung"
+    },
+    "description": {
+      "zh": "看完海生館的海底隧道，走過恆春古城南門與船帆石，到像碉堡的鵝鑾鼻燈塔吹海風，晚上逛墾丁大街。",
+      "en": "From an underwater tunnel past walled Hengchun and a sail-shaped rock to a lighthouse built like a fort, then Kenting Street at night."
+    },
+    "spotCount": 6,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-pif-kenting.jpg"
+  },
+  {
+    "id": "tw-pif-pingtung-city",
+    "country": "TW",
+    "name": {
+      "zh": "屏東：眷村、菸廠與山腳下的教堂",
+      "en": "Pingtung: Officers' Village, Tobacco Factory and a Foothill Basilica"
+    },
+    "regionLabel": {
+      "zh": "屏東",
+      "en": "Pingtung"
+    },
+    "description": {
+      "zh": "在勝利星村逛老宿舍、去菸廠看菸葉，再往山邊走，看百年教堂和原住民的石板屋。",
+      "en": "Old officers' houses and a tobacco factory in town, then a historic basilica and Indigenous slate houses in the foothills."
+    },
+    "spotCount": 6,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-pif-pingtung-city.jpg"
+  },
+  {
+    "id": "tw-pif-donggang-liuqiu",
+    "country": "TW",
+    "name": {
+      "zh": "東港搭船去小琉球",
+      "en": "Donggang and the Ferry to Liuqiu"
+    },
+    "regionLabel": {
+      "zh": "屏東",
+      "en": "Pingtung"
+    },
+    "description": {
+      "zh": "先看燒王船的東隆宮，再搭船到珊瑚礁小島，環島看花瓶岩和岩洞，回東港吃生魚片。",
+      "en": "See the boat-burning temple, sail to a coral island for Vase Rock and its caves, then return to Donggang for sashimi."
+    },
+    "spotCount": 6,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-pif-donggang-liuqiu.jpg"
+  },
+  {
+    "id": "tw-ttt-coast",
+    "country": "TW",
+    "name": {
+      "zh": "臺東海岸：史前玉器到三仙台",
+      "en": "Taitung Coast: Prehistoric Jade to Sanxiantai"
+    },
+    "regionLabel": {
+      "zh": "臺東",
+      "en": "Taitung"
+    },
+    "description": {
+      "zh": "從史前館的玉器出發，沿太平洋一路往北，看怪石、漂流木和老糖廠，終點是三仙台。",
+      "en": "Start with prehistoric jade, then follow the Pacific north past odd rocks, driftwood art and an old sugar mill to Sanxiantai."
+    },
+    "spotCount": 7,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-ttt-coast.jpg"
+  },
+  {
+    "id": "tw-ttt-rift-valley",
+    "country": "TW",
+    "name": {
+      "zh": "池上稻田、鹿野高台與知本森林",
+      "en": "Chishang Paddies, Luye Highland and Zhiben Forest"
+    },
+    "regionLabel": {
+      "zh": "臺東",
+      "en": "Taitung"
+    },
+    "description": {
+      "zh": "在池上騎單車穿過稻田、吃便當，南下鹿野看縱谷，最後走進知本溫泉旁的森林。",
+      "en": "Cycle Chishang's rice fields, look over the rift valley at Luye, and end in the forest beside Zhiben's hot springs."
+    },
+    "spotCount": 6,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-ttt-rift-valley.jpg"
+  },
+  {
+    "id": "tw-nan-sun-moon-lake",
+    "country": "TW",
+    "name": {
+      "zh": "日月潭：搭船、纜車與集集線終點",
+      "en": "Sun Moon Lake: Boats, a Ropeway and the End of the Jiji Line"
+    },
+    "regionLabel": {
+      "zh": "南投",
+      "en": "Nantou"
+    },
+    "description": {
+      "zh": "清晨看湖、搭船到玄光寺、在文武廟找自己的生日，最後到集集線終點的木業小村車埕。",
+      "en": "Morning on the lake, a boat to Xuanguang Temple, your birthday on the Year Steps, then the old timber village at the end of the Jiji Line."
+    },
+    "spotCount": 7,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-nan-sun-moon-lake.jpg"
+  },
+  {
+    "id": "tw-nan-high-mountains",
+    "country": "TW",
+    "name": {
+      "zh": "溪頭竹林一路上到合歡山",
+      "en": "From Xitou's Bamboo to Hehuanshan"
+    },
+    "regionLabel": {
+      "zh": "南投",
+      "en": "Nantou"
+    },
+    "description": {
+      "zh": "從溪頭的竹林開始，經過埔里的紙教堂和酒廠，一路爬升到清境草原與三千公尺的武嶺。",
+      "en": "Bamboo forest at Xitou, the Paper Dome and brewery in Puli, then up through Cingjing's pastures to 3,275 m at Wuling."
+    },
+    "spotCount": 5,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-nan-high-mountains.jpg"
+  },
+  {
+    "id": "tw-chw-lukang",
+    "country": "TW",
+    "name": {
+      "zh": "鹿港：老街、窄巷與鳳眼糕",
+      "en": "Lukang: Old Lanes and Phoenix-Eye Cakes"
+    },
+    "regionLabel": {
+      "zh": "彰化",
+      "en": "Changhua"
+    },
+    "description": {
+      "zh": "從黑面媽祖的廟口出發，穿過彎彎的老街和只容一人的窄巷，最後帶一盒糕餅回家。",
+      "en": "From the dark-faced Mazu through curving lanes and an alley one person wide, to a box of old-fashioned pastries."
+    },
+    "spotCount": 6,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-chw-lukang.jpg"
+  },
+  {
+    "id": "tw-chw-changhua",
+    "country": "TW",
+    "name": {
+      "zh": "彰化：火車頭旅館、大佛與肉圓",
+      "en": "Changhua: Locomotive Hotel, Great Buddha and Ba-wan"
+    },
+    "regionLabel": {
+      "zh": "彰化",
+      "en": "Changhua"
+    },
+    "description": {
+      "zh": "看火車頭在轉盤上轉彎，吃一顆炸肉圓，走上八卦山看大佛，再去溪湖糖廠搭五分車。",
+      "en": "Watch engines turn at the roundhouse, eat fried ba-wan, climb to the Great Buddha and ride the sugar train at Xihu."
+    },
+    "spotCount": 5,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-chw-changhua.jpg"
   }
 ]

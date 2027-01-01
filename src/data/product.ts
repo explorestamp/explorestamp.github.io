@@ -482,7 +482,7 @@ export const COLLECTIONS: Collection[] = [
     id: "tw-railway-classic-6",
     name: translate({
       id: "product.collection.tw-railway-classic-6.name",
-      message: "老車站：木造月台的時光",
+      message: "老車站：月台上的舊時光",
     }),
     region: translate({
       id: "product.collection.tw-railway-classic-6.region",
@@ -490,7 +490,7 @@ export const COLLECTIONS: Collection[] = [
     }),
     description: translate({
       id: "product.collection.tw-railway-classic-6.description",
-      message: "從山城內灣到平溪菁桐，一座座老車站還留著木造站房和手寫時刻表的味道，一站蓋一枚。",
+      message: "從山城內灣到平溪菁桐，看木造站房、老月台和拱窗大廳，一座老車站蓋一枚。",
     }),
     accent: "#8B5E3C",
     spotCount: 6,
@@ -524,7 +524,7 @@ export const COLLECTIONS: Collection[] = [
     }),
     description: translate({
       id: "product.collection.tw-museum-grand-tour.description",
-      message: "從故宮的翠玉白菜到科博館的恐龍，北中南的博物館，一趟看遍藝術、自然與海港。",
+      message: "從故宮的文物到科博館的恐龍，北中南的博物館，一趟看遍藝術、自然與海港。",
     }),
     accent: "#3A5FA0",
     spotCount: 6,

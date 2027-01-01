@@ -1,15 +1,15 @@
 ---
 slug: /jp-market-food-walk
 title: "Stop walking while you eat: how to collect four Japanese markets, Tokyo to Okinawa"
-sidebar_label: "Japanese Markets to Snack Through"
+sidebar_label: "Japanese Markets: Come Hungry"
 image: https://api.explorestamp.com/covers/jp-market-food-walk.jpg
 description: "Four Japanese markets to collect over several trips: Tokyo's Tsukiji Outer Market, grown on a former graveyard; Kyoto's Nishiki, defended by the painter Ito Jakuchu; Osaka's Kuromon, named after a burnt temple gate; and Naha's Makishi, where upstairs cooks your fish. With closing days and eating rules."
 ---
 
-![Japanese Markets to Snack Through cover photo](https://api.explorestamp.com/covers/jp-market-food-walk.jpg)
+![Japanese Markets: Come Hungry cover photo](https://api.explorestamp.com/covers/jp-market-food-walk.jpg)
 
 > **Japan · 4 places**
-> Markets from Tokyo all the way to Naha: come hungry and eat your way to a stamp at each.
+> Markets from Tokyo to Naha: come hungry, eat at each shop front, and collect a stamp at every one.
 
 A hot slice of omelette in one hand, strolling from stall to stall: that's how many people picture a Japanese market. At Tsukiji in Tokyo and Nishiki in Kyoto, it's no longer welcome.
 
@@ -81,7 +81,7 @@ One trip to Tokyo and one to the Kyoto and Osaka area gives you three. The last 
 
 ## Collecting this route with ExploreStamp
 
-Open ExploreStamp, find "Japanese Markets to Snack Through" among the themed routes and tap "Check in" at each place you reach. The app confirms you're within range, adds the place's stamp to your stamp book and records the date of your first visit. Four house-shaped market stamps make a small street of their own: one from a graveyard, one saved by a painter, one missing its gate and one that cooks your dinner.
+Open ExploreStamp, find "Japanese Markets: Come Hungry" among the themed routes and tap "Check in" at each place you reach. The app confirms you're within range, adds the place's stamp to your stamp book and records the date of your first visit. Four house-shaped market stamps make a small street of their own: one from a graveyard, one saved by a painter, one missing its gate and one that cooks your dinner.
 
 See the other routes under [Explore](/explore).
 

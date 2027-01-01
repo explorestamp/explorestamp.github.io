@@ -1,15 +1,15 @@
 ---
 slug: /tw-railway-classic-6
 title: "The station they decided not to demolish: Jiji and five more railway stops across Taiwan"
-sidebar_label: "Old Stations with Wooden Platforms"
+sidebar_label: "Old Stations, Old Platforms"
 image: https://api.explorestamp.com/covers/tw-railway-classic-6.jpg
 description: "Collect six Taiwan railway stations over several trips: Jingtong's 100-metre coal bins, Neiwan's second-hand turntable, Shengxing's tiger teeth, quake-hit Jiji, Tainan and Hualien. Includes the Jiji Line reopening and the status of Tainan's old station."
 ---
 
-![Old Stations with Wooden Platforms cover photo](https://api.explorestamp.com/covers/tw-railway-classic-6.jpg)
+![Old Stations, Old Platforms cover photo](https://api.explorestamp.com/covers/tw-railway-classic-6.jpg)
 
 > **Taiwan · 6 places**
-> From hillside Neiwan to Jingtong on the Pingxi line, old stations that still keep their wooden halls and old-railway feel.
+> From hillside Neiwan to Jingtong on the Pingxi line: wooden halls, old platforms and arched windows, one stamp per station.
 
 After the earthquake of 21 September 1999, Jiji's wooden station leaned at a painful angle with its beams snapped, and the town was getting ready to pull it down. On day seven Su Ming-hsiu, who worked with a cultural foundation, read about it in the paper, rushed to Jiji and talked the mayor out of it.
 
@@ -99,7 +99,7 @@ After all that old wood and old track, it's a pleasure to find a brand-new stati
 
 ## Collecting this route with ExploreStamp
 
-Open ExploreStamp, find "Old Stations with Wooden Platforms" among the themed routes and tap "Check in" at each place you reach. The app confirms you're within range, adds the place's stamp to your stamp book and records the date of your first visit. Each of the six stamps has a frame notched like a punched ticket. Together they look like a handful of old tickets nobody collected, from places that almost disappeared.
+Open ExploreStamp, find "Old Stations, Old Platforms" among the themed routes and tap "Check in" at each place you reach. The app confirms you're within range, adds the place's stamp to your stamp book and records the date of your first visit. Each of the six stamps has a frame notched like a punched ticket. Together they look like a handful of old tickets nobody collected, from places that almost disappeared.
 
 See the other routes under [Explore](/explore).
 

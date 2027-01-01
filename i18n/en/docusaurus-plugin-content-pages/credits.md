@@ -7,7 +7,7 @@ description: Sources of the photos and other materials used in ExploreStamp, and
 
 The cover photos of the collections in the app come from [Unsplash](https://unsplash.com/) and are used under the [Unsplash License](https://unsplash.com/license). Thank you to these photographers:
 
-- Old Stations with Wooden Platforms — [photo](https://unsplash.com/photos/yOGnM-lHBIo) by [Jumi Park](https://unsplash.com/@zoom_in_park)
+- Old Stations, Old Platforms — [photo](https://unsplash.com/photos/yOGnM-lHBIo) by [Jumi Park](https://unsplash.com/@zoom_in_park)
 - Heritage Trail: Dutch, Qing and Japanese Eras — [photo](https://unsplash.com/photos/k-0dpx_h70k) by [Poh Soo Donald Soh](https://unsplash.com/@donaldart)
 - A Walk Through Tainan: Forts, a Station and Tofu Pudding — [photo](https://unsplash.com/photos/a0AIBFxVrb4) by [Eagan Hsu](https://unsplash.com/@eaganhsu)
 - Museums North to South: New Ways to See the World — [photo](https://unsplash.com/photos/rCQCm8rvtgo) by [Ricky LK](https://unsplash.com/@rickyrynselo)
@@ -20,7 +20,7 @@ The cover photos of the collections in the app come from [Unsplash](https://unsp
 - A Day in Osaka: Castle, Market and Your Own Cup Noodles — [photo](https://unsplash.com/photos/BZ9aSxEJXcc) by [fumiko nishida](https://unsplash.com/@pontanishida)
 - Hokkaido: Sweets, Beer and Lavender — [photo](https://unsplash.com/photos/KzAiQAFcfIc) by [Cindy Bissig](https://unsplash.com/@cindybissig)
 - Okinawa Loop: Shuri Castle to Churaumi — [photo](https://unsplash.com/photos/II5G3-Jb9AY) by [Monineath Horn](https://unsplash.com/@neathhorn)
-- Japanese Markets to Snack Through — [photo](https://unsplash.com/photos/iGHMrA4iLCg) by [EMANUELE Ricciardi](https://unsplash.com/@manuricc2_kl)
+- Japanese Markets: Come Hungry — [photo](https://unsplash.com/photos/iGHMrA4iLCg) by [EMANUELE Ricciardi](https://unsplash.com/@manuricc2_kl)
 - Macao Heritage: From the Ruins to an Egg Tart — [photo](https://unsplash.com/photos/qR9JKwEt2dI) by [Stephan HK](https://unsplash.com/@chromatograph)
 - Seoul's Palaces and Hanok Lanes — [photo](https://unsplash.com/photos/RbaGeW_LbGs) by [Daniel Bernard](https://unsplash.com/@nardly)
 - Seoul: Book Walls, Markets and Namsan at Night — [photo](https://unsplash.com/photos/x7Xd-ZvcZzM) by [Håkon Grimstad](https://unsplash.com/@grimstad)
@@ -145,5 +145,17 @@ The cover photos of the collections in the app come from [Unsplash](https://unsp
 - Kanazawa's Kenroku-en, Then Shirakawa-gō — [photo](https://unsplash.com/photos/zfpzbZmHplY) by [Ryan Moorhouse](https://unsplash.com/@ryanm98981)
 - Hiroshima: Peace Park and Okonomiyaki — [photo](https://unsplash.com/photos/DO_UCDkM94U) by [Björn](https://unsplash.com/@camaradon)
 - Miyajima's Floating Torii and the Inland Sea — [photo](https://unsplash.com/photos/-5OY5Gx1e60) by [Manos Konstantinidis](https://unsplash.com/@manosim)
+
+These cover photos come from [Wikimedia Commons](https://commons.wikimedia.org/) under the license shown for each, cropped and resized:
+
+- Kenting: Old City Gate to the Main Island's Southernmost Lighthouse — [photo](https://commons.wikimedia.org/wiki/File:Straight_highway_near_Longpan_Park_in_Kenting_National_Park.jpg) by [Jackly](https://commons.wikimedia.org/wiki/File:Straight_highway_near_Longpan_Park_in_Kenting_National_Park.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- Pingtung: Officers' Village, Tobacco Factory and a Foothill Basilica — [photo](https://commons.wikimedia.org/wiki/File:Catholic_Church_of_Wanchin_%28Taiwan%29.jpg) by [Chen-Pan Liao (shifted by Rabanus Flavus)](https://commons.wikimedia.org/wiki/File:Catholic_Church_of_Wanchin_%28Taiwan%29.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- Donggang and the Ferry to Liuqiu — [photo](https://commons.wikimedia.org/wiki/File:Vase_Rock_on_Lambai_Island_%28Xiaoliuqiu%29.jpg) by [Jun Jie Yam](https://commons.wikimedia.org/wiki/File:Vase_Rock_on_Lambai_Island_%28Xiaoliuqiu%29.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- Taitung Coast: Prehistoric Jade to Sanxiantai — [photo](https://commons.wikimedia.org/wiki/File:Sunrise_at_the_Sansiantai.jpg) by [白士 李](https://commons.wikimedia.org/wiki/File:Sunrise_at_the_Sansiantai.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- Chishang Paddies, Luye Highland and Zhiben Forest — [photo](https://commons.wikimedia.org/wiki/File:Mr._Brown_Avenue,_Chishang.jpg) by [lumoplank](https://commons.wikimedia.org/wiki/File:Mr._Brown_Avenue,_Chishang.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Sun Moon Lake: Boats, a Ropeway and the End of the Jiji Line — [photo](https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake_%E6%97%A5%E6%9C%88%E6%BD%AD_-_panoramio_%2828%29.jpg) by [lienyuan lee](https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake_%E6%97%A5%E6%9C%88%E6%BD%AD_-_panoramio_%2828%29.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- From Xitou's Bamboo to Hehuanshan — [photo](https://commons.wikimedia.org/wiki/File:Sunshine_over_Hehuanshan.jpg) by [yc ku](https://commons.wikimedia.org/wiki/File:Sunshine_over_Hehuanshan.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- Lukang: Old Lanes and Phoenix-Eye Cakes — [photo](https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E5%A4%A9%E5%90%8E%E5%AE%AE_Lugang_Tianhou_Temple_-_panoramio.jpg) by [lienyuan lee](https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E5%A4%A9%E5%90%8E%E5%AE%AE_Lugang_Tianhou_Temple_-_panoramio.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- Changhua: Locomotive Hotel, Great Buddha and Ba-wan — [photo](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png) by [RwysTC](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 
 Chihkan Tower photo on the homepage postcard example and the "Meet ExploreStamp" and "A Walk Through Tainan" post covers — [photo](https://unsplash.com/photos/UGxHQLfU4Aw) by [Ricky LK](https://unsplash.com/@rickyrynselo)

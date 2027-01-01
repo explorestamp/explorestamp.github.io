@@ -7,7 +7,7 @@ description: 探索印記使用的照片與素材出處，以及我們要感謝�
 
 App 裡任務集的封面照片來自 [Unsplash](https://unsplash.com/)，依 [Unsplash 授權](https://unsplash.com/license)使用。謝謝這些攝影師：
 
-- 老車站：木造月台的時光 — [Jumi Park](https://unsplash.com/@zoom_in_park) 拍攝的[照片](https://unsplash.com/photos/yOGnM-lHBIo)
+- 老車站：月台上的舊時光 — [Jumi Park](https://unsplash.com/@zoom_in_park) 拍攝的[照片](https://unsplash.com/photos/yOGnM-lHBIo)
 - 古蹟尋跡：荷蘭、清朝到日治 — [Poh Soo Donald Soh](https://unsplash.com/@donaldart) 拍攝的[照片](https://unsplash.com/photos/k-0dpx_h70k)
 - 府城散策：古堡、老車站與一碗豆花 — [Eagan Hsu](https://unsplash.com/@eaganhsu) 拍攝的[照片](https://unsplash.com/photos/a0AIBFxVrb4)
 - 北中南博物館：換個方式看世界 — [Ricky LK](https://unsplash.com/@rickyrynselo) 拍攝的[照片](https://unsplash.com/photos/rCQCm8rvtgo)
@@ -20,7 +20,7 @@ App 裡任務集的封面照片來自 [Unsplash](https://unsplash.com/)，依 [U
 - 大阪一日：城堡、市場與自己的杯麵 — [fumiko nishida](https://unsplash.com/@pontanishida) 拍攝的[照片](https://unsplash.com/photos/BZ9aSxEJXcc)
 - 北海道：甜點、啤酒與薰衣草 — [Cindy Bissig](https://unsplash.com/@cindybissig) 拍攝的[照片](https://unsplash.com/photos/KzAiQAFcfIc)
 - 沖繩本島：首里城一路到美麗海 — [Monineath Horn](https://unsplash.com/@neathhorn) 拍攝的[照片](https://unsplash.com/photos/II5G3-Jb9AY)
-- 日本市場：邊走邊吃 — [EMANUELE Ricciardi](https://unsplash.com/@manuricc2_kl) 拍攝的[照片](https://unsplash.com/photos/iGHMrA4iLCg)
+- 日本市場：空著肚子去 — [EMANUELE Ricciardi](https://unsplash.com/@manuricc2_kl) 拍攝的[照片](https://unsplash.com/photos/iGHMrA4iLCg)
 - 澳門世遺：大三巴走到一顆蛋塔 — [Stephan HK](https://unsplash.com/@chromatograph) 拍攝的[照片](https://unsplash.com/photos/qR9JKwEt2dI)
 - 首爾宮殿與韓屋村 — [Daniel Bernard](https://unsplash.com/@nardly) 拍攝的[照片](https://unsplash.com/photos/RbaGeW_LbGs)
 - 首爾：書牆、市場與南山夜景 — [Håkon Grimstad](https://unsplash.com/@grimstad) 拍攝的[照片](https://unsplash.com/photos/x7Xd-ZvcZzM)
@@ -30,7 +30,7 @@ App 裡任務集的封面照片來自 [Unsplash](https://unsplash.com/)，依 [U
 - 香港老街、廟宇與天壇大佛 — [Rex](https://unsplash.com/@zingtam) 拍攝的[照片](https://unsplash.com/photos/jVYeecgUGVQ)
 - 雪梨港：歌劇院與岩石區 — [Jamie Davies](https://unsplash.com/@jamie_davies) 拍攝的[照片](https://unsplash.com/photos/Hao52Fu9-F8)
 - 墨爾本：巷弄、圖書館與市場 — [Fabian Mardi](https://unsplash.com/@fabianmardi) 拍攝的[照片](https://unsplash.com/photos/o3TZx8_j7FE)
-- 昆士蘭：抱無尾熊、搭火車上山 — [Josh Withers](https://unsplash.com/@joshwithers) 拍攝的[照片](https://unsplash.com/photos/h-AaWEyvwxw)
+- 昆士蘭：看無尾熊、搭火車上山 — [Josh Withers](https://unsplash.com/@joshwithers) 拍攝的[照片](https://unsplash.com/photos/h-AaWEyvwxw)
 - 紐西蘭北島：火山、哈比村與地熱 — [Andres Iga](https://unsplash.com/@andresiga) 拍攝的[照片](https://unsplash.com/photos/7XKkJVw1d8c)
 - 紐西蘭南島：纜車、漢堡與湖畔教堂 — [Rodrigo Kammer](https://unsplash.com/@rodkammer) 拍攝的[照片](https://unsplash.com/photos/50AdtU8GbJ4)
 - 華沙：重建的老城與新的華沙 — [Lāsma Artmane](https://unsplash.com/@lasmaa) 拍攝的[照片](https://unsplash.com/photos/p6gxHYb43v0)
@@ -145,5 +145,17 @@ App 裡任務集的封面照片來自 [Unsplash](https://unsplash.com/)，依 [U
 - 金澤兼六園，再到白川鄉 — [Ryan Moorhouse](https://unsplash.com/@ryanm98981) 拍攝的[照片](https://unsplash.com/photos/zfpzbZmHplY)
 - 廣島：和平公園與御好燒 — [Björn](https://unsplash.com/@camaradon) 拍攝的[照片](https://unsplash.com/photos/DO_UCDkM94U)
 - 宮島海上鳥居與瀨戶內 — [Manos Konstantinidis](https://unsplash.com/@manosim) 拍攝的[照片](https://unsplash.com/photos/-5OY5Gx1e60)
+
+以下封面照片來自 [Wikimedia Commons](https://commons.wikimedia.org/)，依各張照片標示的授權使用，經過裁切與縮小：
+
+- 墾丁：古城門走到臺灣本島最南的燈塔 — [Jackly](https://commons.wikimedia.org/wiki/File:Straight_highway_near_Longpan_Park_in_Kenting_National_Park.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Straight_highway_near_Longpan_Park_in_Kenting_National_Park.jpg)，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- 屏東：眷村、菸廠與山腳下的教堂 — [Chen-Pan Liao (shifted by Rabanus Flavus)](https://commons.wikimedia.org/wiki/File:Catholic_Church_of_Wanchin_%28Taiwan%29.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Catholic_Church_of_Wanchin_%28Taiwan%29.jpg)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- 東港搭船去小琉球 — [Jun Jie Yam](https://commons.wikimedia.org/wiki/File:Vase_Rock_on_Lambai_Island_%28Xiaoliuqiu%29.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Vase_Rock_on_Lambai_Island_%28Xiaoliuqiu%29.jpg)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- 臺東海岸：史前玉器到三仙台 — [白士 李](https://commons.wikimedia.org/wiki/File:Sunrise_at_the_Sansiantai.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Sunrise_at_the_Sansiantai.jpg)，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- 池上稻田、鹿野高台與知本森林 — [lumoplank](https://commons.wikimedia.org/wiki/File:Mr._Brown_Avenue,_Chishang.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Mr._Brown_Avenue,_Chishang.jpg)，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- 日月潭：搭船、纜車與集集線終點 — [lienyuan lee](https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake_%E6%97%A5%E6%9C%88%E6%BD%AD_-_panoramio_%2828%29.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Sun_Moon_Lake_%E6%97%A5%E6%9C%88%E6%BD%AD_-_panoramio_%2828%29.jpg)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- 溪頭竹林一路上到合歡山 — [yc ku](https://commons.wikimedia.org/wiki/File:Sunshine_over_Hehuanshan.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Sunshine_over_Hehuanshan.jpg)，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
+- 鹿港：老街、窄巷與鳳眼糕 — [lienyuan lee](https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E5%A4%A9%E5%90%8E%E5%AE%AE_Lugang_Tianhou_Temple_-_panoramio.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E5%A4%A9%E5%90%8E%E5%AE%AE_Lugang_Tianhou_Temple_-_panoramio.jpg)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- 彰化：火車頭旅館、大佛與肉圓 — [RwysTC](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
 
 首頁明信片範例、「認識 ExploreStamp 探索印記」與「府城散策」文章封面的赤崁樓照片 — [Ricky LK](https://unsplash.com/@rickyrynselo) 拍攝的[照片](https://unsplash.com/photos/UGxHQLfU4Aw)

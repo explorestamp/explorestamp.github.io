@@ -9,7 +9,7 @@ description: "Six Taiwan museums and the stories behind them: Lanyang's tilted r
 ![Museums North to South: New Ways to See the World cover photo](https://api.explorestamp.com/covers/tw-museum-grand-tour.jpg)
 
 > **Taiwan · 6 places**
-> From jade cabbage at the Palace Museum to dinosaurs in Taichung, museums from north to south.
+> From the treasures of the Palace Museum to dinosaurs in Taichung, museums from north to south.
 
 A boy in Tainan who didn't care for school kept slipping into a small free museum. Years later, with a factory fortune behind him, he built a far bigger one, and at first he didn't charge for that either.
 

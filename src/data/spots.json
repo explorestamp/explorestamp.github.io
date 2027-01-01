@@ -4243,5 +4243,455 @@
     "id": "jp-onm-worship-senkoji",
     "category": "worship",
     "country": "JP"
+  },
+  {
+    "id": "tw-kel-railway-keelung",
+    "category": "railway",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-landmark-oceanplaza",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-worship-qingan",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-market-kanziding",
+    "category": "market",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-nightmarket-miaokou",
+    "category": "nightMarket",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-worship-dianji",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-food-lihu",
+    "category": "food",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-food-lianzhen",
+    "category": "food",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-landmark-keelungtower",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-parkgarden-zhongzheng",
+    "category": "parkGarden",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-heritage-ershawan",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-landmark-zhengbin",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-heritage-agenor",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-nature-hepingisland",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-railway-badouzi",
+    "category": "railway",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-museum-nmmst",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-zooaquarium-chaojing",
+    "category": "zooAquarium",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-nature-wangyougu",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-worship-xiandong",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-heritage-baimiweng",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-heritage-dawulun",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kel-nature-qingrenhu",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "jp-isg-beachisland-kabirabay",
+    "category": "beachIsland",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-beachisland-yonehara",
+    "category": "beachIsland",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-nature-ugansaki",
+    "category": "nature",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-landmark-tamatorizaki",
+    "category": "landmark",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-landmark-hirakubozaki",
+    "category": "landmark",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-nature-limestonecave",
+    "category": "nature",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-beachisland-sukuji",
+    "category": "beachIsland",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-airport-ishigaki",
+    "category": "airport",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-landmark-portterminal",
+    "category": "landmark",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-market-publicmarket",
+    "category": "market",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-memorial-730",
+    "category": "memorial",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-worship-torinji",
+    "category": "worship",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-heritage-miyaradonchi",
+    "category": "heritage",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-museum-yaeyama",
+    "category": "museum",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-memorial-tojinbaka",
+    "category": "memorial",
+    "country": "JP"
+  },
+  {
+    "id": "jp-isg-museum-observatory",
+    "category": "museum",
+    "country": "JP"
+  },
+  {
+    "id": "tw-pif-heritage-hengchunsouthgate",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-zooaquarium-nmmba",
+    "category": "zooAquarium",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-nature-chuanfanshi",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-nightmarket-kenting",
+    "category": "nightMarket",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-heritage-eluanbi",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-nature-longpan",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-historicdistrict-shengli",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-library-main",
+    "category": "library",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-museum-pingtung1936",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-nightmarket-pingtung",
+    "category": "nightMarket",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-worship-wanjin",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-museum-indigenous",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-worship-donglong",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-market-huaqiao",
+    "category": "market",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-nature-vaserock",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-nature-beautycave",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-nature-geebanbay",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-pif-heritage-wuguicave",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-museum-prehistory",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-parkgarden-forestpark",
+    "category": "parkGarden",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-nightmarket-taitung",
+    "category": "nightMarket",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-nature-xiaoyeliu",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-beachisland-jialulan",
+    "category": "beachIsland",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-heritage-dulansugar",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-beachisland-sanxiantai",
+    "category": "beachIsland",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-railway-chishang",
+    "category": "railway",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-landmark-brownavenue",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-nature-dapochi",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-parkgarden-guanshan",
+    "category": "parkGarden",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-landmark-luyehighland",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-ttt-nature-zhiben",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-landmark-xiangshan",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-nature-shuishepier",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-worship-wenwu",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-landmark-ropeway",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-historicdistrict-itathao",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-worship-xuanguang",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-railway-checheng",
+    "category": "railway",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-nature-xitou",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-landmark-paperdome",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-factory-pulibrewery",
+    "category": "factory",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-nature-cingjing",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-nan-nature-hehuanshan",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-worship-lukangmazu",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-historicdistrict-lukang",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-heritage-molane",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-museum-folkarts",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-food-yuzhenzhai",
+    "category": "food",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-heritage-roundhouse",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-landmark-greatbuddha",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-worship-confucius",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-chw-food-azhang",
+    "category": "food",
+    "country": "TW"
   }
 ]

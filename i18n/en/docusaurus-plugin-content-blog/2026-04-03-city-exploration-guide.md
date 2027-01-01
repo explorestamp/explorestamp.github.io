@@ -27,7 +27,7 @@ Walk up to Chihkan Tower, tap "Check in", and a hexagonal heritage stamp drops i
 
 When you open the app, the first screen shows themed collections. Each route picks a set of places around one theme, for example:
 
-- **Old Stations with Wooden Platforms**: Neiwan, Jiji, Shengxing, Jingtong and other stations that still have their wooden station buildings
+- **Old Stations, Old Platforms**: Neiwan, Jiji, Shengxing, Jingtong and other stations that still have their wooden station buildings
 - **A Walk Through Tainan: Forts, a Station and Tofu Pudding**: historic sites, a station and a library in Tainan, finished off with a bowl of tofu pudding
 - **Night Markets: Eat Your Way Around Taiwan**: from Ay-Chung Flour-Rice Noodle to Penshui Turkey Rice
 - **Gardens and Forests to Slow Down In**: from Erbazi Botanical Garden to the Fuyuan forest park

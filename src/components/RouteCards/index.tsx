@@ -14,7 +14,8 @@ type Collection = {
   regionLabel: Localized;
   description: Localized;
   spotCount: number;
-  coverImageUrl: string;
+  // 還沒有封面照片的路線省略這個欄位。
+  coverImageUrl?: string;
 };
 
 /** 主題探索頁的路線卡片：封面照片、名稱、地區、景點數與簡介。 */
@@ -41,14 +42,18 @@ export default function RouteCards({
         const article = articles.get(c.id);
         const body = (
           <>
-            <img
-              className={styles.cover}
-              src={c.coverImageUrl}
-              alt={c.name[lang]}
-              loading="lazy"
-              width={1200}
-              height={800}
-            />
+            {c.coverImageUrl ? (
+              <img
+                className={styles.cover}
+                src={c.coverImageUrl}
+                alt={c.name[lang]}
+                loading="lazy"
+                width={1200}
+                height={800}
+              />
+            ) : (
+              <div className={styles.cover} aria-hidden="true" />
+            )}
             <div className={styles.body}>
               <div className={styles.meta}>
                 {c.regionLabel[lang]} ·{" "}
