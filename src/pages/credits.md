@@ -146,7 +146,7 @@ App 裡任務集的封面照片來自 [Unsplash](https://unsplash.com/)，依 [U
 - 廣島：和平公園與御好燒 — [Björn](https://unsplash.com/@camaradon) 拍攝的[照片](https://unsplash.com/photos/DO_UCDkM94U)
 - 宮島海上鳥居與瀨戶內 — [Manos Konstantinidis](https://unsplash.com/@manosim) 拍攝的[照片](https://unsplash.com/photos/-5OY5Gx1e60)
 
-以下封面照片來自 [Wikimedia Commons](https://commons.wikimedia.org/)，依各張照片標示的授權使用，經過裁切與縮小：
+以下封面照片來自 [Wikimedia Commons](https://commons.wikimedia.org/)，依各張照片標示的授權使用，經過裁切與縮小，改作後的圖片沿用原照片的授權：
 
 - 墾丁：古城門走到臺灣本島最南的燈塔 — [Jackly](https://commons.wikimedia.org/wiki/File:Straight_highway_near_Longpan_Park_in_Kenting_National_Park.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Straight_highway_near_Longpan_Park_in_Kenting_National_Park.jpg)，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
 - 屏東：眷村、菸廠與山腳下的教堂 — [Chen-Pan Liao (shifted by Rabanus Flavus)](https://commons.wikimedia.org/wiki/File:Catholic_Church_of_Wanchin_%28Taiwan%29.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Catholic_Church_of_Wanchin_%28Taiwan%29.jpg)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
@@ -157,6 +157,14 @@ App 裡任務集的封面照片來自 [Unsplash](https://unsplash.com/)，依 [U
 - 溪頭竹林一路上到合歡山 — [yc ku](https://commons.wikimedia.org/wiki/File:Sunshine_over_Hehuanshan.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Sunshine_over_Hehuanshan.jpg)，[CC BY 2.0](https://creativecommons.org/licenses/by/2.0)
 - 鹿港：老街、窄巷與鳳眼糕 — [lienyuan lee](https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E5%A4%A9%E5%90%8E%E5%AE%AE_Lugang_Tianhou_Temple_-_panoramio.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E5%A4%A9%E5%90%8E%E5%AE%AE_Lugang_Tianhou_Temple_-_panoramio.jpg)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
 - 彰化：火車頭旅館、大佛與肉圓 — [RwysTC](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:The_Changhua_Roundhouse_2024.png)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+- 苗栗山線：斷橋、木雕與火車頭 — [Chien-Hung Lee](https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E9%A8%B0%E6%96%B7%E6%A9%8B001.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E9%A8%B0%E6%96%B7%E6%A9%8B001.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- 南庄老街、獅頭山與向天湖 — [Jui-Nan Lin](https://commons.wikimedia.org/wiki/File:Xiang_Ten_Lake.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Xiang_Ten_Lake.jpg)，[CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0)
+- 苗栗海線：白沙屯媽祖與藺草香 — [lienyuan lee](https://commons.wikimedia.org/wiki/File:%E9%80%9A%E5%AE%B5%E7%A5%9E%E7%A4%BE_Tongxiao_Shinto_Shrine_-_panoramio.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:%E9%80%9A%E5%AE%B5%E7%A5%9E%E7%A4%BE_Tongxiao_Shinto_Shrine_-_panoramio.jpg)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- 馬公：媽祖廟、四眼井與海邊眷村 — [Jgfhhgf942zo](https://commons.wikimedia.org/wiki/File:Mazu_Temple_%28Magong%29.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Mazu_Temple_%28Magong%29.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- 澎湖北環：跨海大橋到漁翁島燈塔 — [舟集 Toadboat](https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E5%B4%81%E5%8F%A4%E5%8E%9D%E7%BE%A4_%288%29.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:%E4%BA%8C%E5%B4%81%E5%8F%A4%E5%8E%9D%E7%BE%A4_%288%29.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
+- 金門西半島：後浦、水頭與翟山坑道 — [姜 明雄](https://commons.wikimedia.org/wiki/File:Juguang_Tower_20180727.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Juguang_Tower_20180727.jpg)，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- 金門：古寧頭戰場到山后古厝 — [rheins](https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%AE%81%E5%A4%B4%E6%92%AD%E9%9F%B3%E5%A2%99_-_Guningtou_Broadcasting_Wall_-_2015.01_-_panoramio.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%AE%81%E5%A4%B4%E6%92%AD%E9%9F%B3%E5%A2%99_-_Guningtou_Broadcasting_Wall_-_2015.01_-_panoramio.jpg)，[CC BY 3.0](https://creativecommons.org/licenses/by/3.0)
+- 馬祖：南竿坑道與北竿石頭屋 — [Terry850324](https://commons.wikimedia.org/wiki/File:Qinbi_Village_20250913_01.jpg) 拍攝的[照片](https://commons.wikimedia.org/wiki/File:Qinbi_Village_20250913_01.jpg)，[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 首頁明信片範例、「認識 ExploreStamp 探索印記」與「府城散策」文章封面的赤崁樓照片 — [Ricky LK](https://unsplash.com/@rickyrynselo) 拍攝的[照片](https://unsplash.com/photos/UGxHQLfU4Aw)
 

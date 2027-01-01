@@ -182,5 +182,21 @@
   "sidebar.resourceSidebar.category.taiwan-taitung": {
     "message": "Taitung",
     "description": "The label for category 臺東 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-miaoli": {
+    "message": "Miaoli",
+    "description": "The label for category 苗栗 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-penghu": {
+    "message": "Penghu",
+    "description": "The label for category 澎湖 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-kinmen": {
+    "message": "Kinmen",
+    "description": "The label for category 金門 in sidebar resourceSidebar"
+  },
+  "sidebar.resourceSidebar.category.taiwan-matsu": {
+    "message": "Matsu",
+    "description": "The label for category 馬祖 in sidebar resourceSidebar"
   }
 }

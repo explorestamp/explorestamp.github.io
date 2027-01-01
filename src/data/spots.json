@@ -4693,5 +4693,195 @@
     "id": "tw-chw-food-azhang",
     "category": "food",
     "country": "TW"
+  },
+  {
+    "id": "tw-mia-heritage-longteng",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-museum-woodsculpture",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-museum-hakka",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-museum-railway",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-historicdistrict-nanzhuang",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-worship-quanhuatang",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-nature-xiangtian",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-worship-gongtian",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-heritage-tongxiaoshrine",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-museum-triangle",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-worship-tianhou",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-historicdistrict-zhongyang",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-historicdistrict-duxing",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-landmark-xiying",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-museum-living",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-nature-banyan",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-landmark-greatbridge",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-historicdistrict-erkan",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-nature-daguoye",
+    "category": "nature",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-heritage-xiyufort",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-peh-heritage-yuwengdao",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-historicdistrict-houpu",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-heritage-zongbing",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-historicdistrict-shuitou",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-heritage-zhaishan",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-memorial-guningtou",
+    "category": "memorial",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-heritage-beishan",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-worship-haiyin",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-historicdistrict-shanhou",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-kmn-heritage-shishan",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-lnn-worship-tianhou",
+    "category": "worship",
+    "country": "TW"
+  },
+  {
+    "id": "tw-lnn-landmark-mazu",
+    "category": "landmark",
+    "country": "TW"
+  },
+  {
+    "id": "tw-lnn-historicdistrict-jinsha",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-lnn-heritage-beihai",
+    "category": "heritage",
+    "country": "TW"
+  },
+  {
+    "id": "tw-lnn-factory-tunnel88",
+    "category": "factory",
+    "country": "TW"
+  },
+  {
+    "id": "tw-lnn-historicdistrict-qinbi",
+    "category": "historicDistrict",
+    "country": "TW"
+  },
+  {
+    "id": "tw-lnn-museum-warpeace",
+    "category": "museum",
+    "country": "TW"
+  },
+  {
+    "id": "tw-mia-railway-xinpu",
+    "category": "railway",
+    "country": "TW"
   }
 ]

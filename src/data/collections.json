@@ -2729,5 +2729,149 @@
     },
     "spotCount": 5,
     "coverImageUrl": "https://api.explorestamp.com/covers/tw-chw-changhua.jpg"
+  },
+  {
+    "id": "tw-mia-mountain-line",
+    "country": "TW",
+    "name": {
+      "zh": "苗栗山線：斷橋、木雕與火車頭",
+      "en": "Miaoli Mountain Line: Broken Bridge, Woodcarving and Locomotives"
+    },
+    "regionLabel": {
+      "zh": "苗栗",
+      "en": "Miaoli"
+    },
+    "description": {
+      "zh": "從勝興車站出發，到山谷看龍騰斷橋，再逛三義木雕和客家文化館，最後到苗栗火車頭園區。",
+      "en": "Start at Shengxing Station, see the broken bridge in its valley, visit the woodcarving and Hakka museums, and finish among the locomotives in Miaoli City."
+    },
+    "spotCount": 5,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-mia-mountain-line.jpg"
+  },
+  {
+    "id": "tw-mia-nanzhuang",
+    "country": "TW",
+    "name": {
+      "zh": "南庄老街、獅頭山與向天湖",
+      "en": "Nanzhuang, Lion's Head Mountain and Xiangtian Lake"
+    },
+    "regionLabel": {
+      "zh": "苗栗",
+      "en": "Miaoli"
+    },
+    "description": {
+      "zh": "在南庄老街吃桂花湯圓，爬獅頭山看山壁上的廟，再到賽夏族的向天湖。",
+      "en": "Osmanthus dumplings in Nanzhuang, cliffside temples on Lion's Head Mountain, and a lake in Saisiyat country."
+    },
+    "spotCount": 3,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-mia-nanzhuang.jpg"
+  },
+  {
+    "id": "tw-mia-coast",
+    "country": "TW",
+    "name": {
+      "zh": "苗栗海線：白沙屯媽祖與藺草香",
+      "en": "Miaoli Coast: the Baishatun Mazu and Rush Weaving"
+    },
+    "regionLabel": {
+      "zh": "苗栗",
+      "en": "Miaoli"
+    },
+    "description": {
+      "zh": "從白沙屯媽祖的家出發，到新埔木造車站和通霄神社，再看苑裡的藺草怎麼編成帽子。",
+      "en": "Start at the home of the Baishatun Mazu, stop at Xinpu's wooden station and Tongxiao Shrine, then see how Yuanli turns rush into hats."
+    },
+    "spotCount": 4,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-mia-coast.jpg"
+  },
+  {
+    "id": "tw-peh-magong",
+    "country": "TW",
+    "name": {
+      "zh": "馬公：媽祖廟、四眼井與海邊眷村",
+      "en": "Magong: a Mazu Temple, a Four-Mouthed Well and a Seaside Village"
+    },
+    "regionLabel": {
+      "zh": "澎湖",
+      "en": "Penghu"
+    },
+    "description": {
+      "zh": "先到澎湖生活博物館認識島嶼，再走天后宮、中央老街和海邊老眷村，傍晚到觀音亭看夕陽。",
+      "en": "Get to know the islands at the Penghu Living Museum, walk from the Tianhou Temple through the old street and a seaside garrison village, and finish with sunset at Guanyinting."
+    },
+    "spotCount": 5,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-peh-magong.jpg"
+  },
+  {
+    "id": "tw-peh-xiyu",
+    "country": "TW",
+    "name": {
+      "zh": "澎湖北環：跨海大橋到漁翁島燈塔",
+      "en": "Penghu's North Loop: Great Bridge to Yuwengdao Lighthouse"
+    },
+    "regionLabel": {
+      "zh": "澎湖",
+      "en": "Penghu"
+    },
+    "description": {
+      "zh": "先看通梁古榕，過跨海大橋到西嶼，走訪二崁聚落、玄武岩石柱和清代砲臺，終點是漁翁島燈塔。",
+      "en": "Start under the Tongliang banyan, cross the Great Bridge to Xiyu, then visit Erkan village, the basalt columns and a Qing fort before finishing at Yuwengdao Lighthouse."
+    },
+    "spotCount": 6,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-peh-xiyu.jpg"
+  },
+  {
+    "id": "tw-kmn-jincheng",
+    "country": "TW",
+    "name": {
+      "zh": "金門西半島：後浦、水頭與翟山坑道",
+      "en": "Western Kinmen: Houpu, Shuitou and Zhaishan Tunnel"
+    },
+    "regionLabel": {
+      "zh": "金門",
+      "en": "Kinmen"
+    },
+    "description": {
+      "zh": "從莒光樓和後浦老街開始，到水頭看防盜匪的得月樓，最後走進停過小艇的翟山坑道。",
+      "en": "Juguang Tower and old Houpu, the gun tower and villas of Shuitou, and a granite tunnel built for supply boats."
+    },
+    "spotCount": 5,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-kmn-jincheng.jpg"
+  },
+  {
+    "id": "tw-kmn-guningtou-shanhou",
+    "country": "TW",
+    "name": {
+      "zh": "金門：古寧頭戰場到山后古厝",
+      "en": "Kinmen: Guningtou Battlefield to Shanhou's Old Houses"
+    },
+    "regionLabel": {
+      "zh": "金門",
+      "en": "Kinmen"
+    },
+    "description": {
+      "zh": "在古寧頭認識 1949 年的戰役，走上太武山，再到山后看古厝和藏在坑道裡的大砲。",
+      "en": "The 1949 battlefield at Guningtou, a walk up Mt. Taiwu, then old houses and a hidden howitzer near Shanhou."
+    },
+    "spotCount": 5,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-kmn-guningtou-shanhou.jpg"
+  },
+  {
+    "id": "tw-lnn-nangan-beigan",
+    "country": "TW",
+    "name": {
+      "zh": "馬祖：南竿坑道與北竿石頭屋",
+      "en": "Matsu: Nangan's Tunnels and Beigan's Stone Houses"
+    },
+    "regionLabel": {
+      "zh": "馬祖",
+      "en": "Matsu"
+    },
+    "description": {
+      "zh": "第一天在南竿拜媽祖、走漁村、看坑道和酒甕，第二天搭船到北竿，走進芹壁的花崗岩聚落。",
+      "en": "Spend a day on Nangan with Mazu, a fishing village, tunnels and wine jars, then take the ferry to Beigan for the granite houses of Qinbi."
+    },
+    "spotCount": 7,
+    "coverImageUrl": "https://api.explorestamp.com/covers/tw-lnn-nangan-beigan.jpg"
   }
 ]
